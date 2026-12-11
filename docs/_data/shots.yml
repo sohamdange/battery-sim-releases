@@ -49,9 +49,9 @@
   capture: Pack Builder layer layout with parallel groups coloured.
 - id: thermal-setup
   file: thermal-setup.png
-  title: Thermal connections
-  alt: Pack Builder thermal connections between neighbouring cells, with their thermal resistances
-  capture: Pack Builder thermal connections table and connection diagram for the same pack.
+  title: Thermal section
+  alt: Pack Builder Thermal section with its four steps, the cooling table with air values for the fan off and on, and the pack map
+  capture: Pack Builder Thermal section (0.4.0), Cooling step open on a 192-cell module with a fan and a heater, map on Cooling.
 - id: thermal-map
   file: thermal-map.png
   title: Temperature across the pack

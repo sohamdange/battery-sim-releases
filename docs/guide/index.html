@@ -87,7 +87,7 @@ hero_lede: Install the app, build your first simulation step by step, then learn
           <h2>Build a pack</h2>
           <p class="muted">In the app: <strong>Pack Builder</strong></p>
           <p>Choose the cell, then arrange cells in layers using a rectangular or diagonal layout. Pick how they are wired (column-parallel, row-parallel or custom groups) and set the series and parallel link resistances. The builder shows the layout and the resulting voltage, capacity and energy as you edit.</p>
-          <p>For a thermal study, check the cell-to-cell thermal connections and set cooling to the air or a coolant plate.</p>
+          <p>For a thermal study, open the Thermal section and work through its steps: groups of cells, the cell-to-cell connections, cooling to the air or a coolant plate (with a fan or pump if the pack has one), and heaters.</p>
           <div class="callout"><p><strong>Common mistake:</strong> mixing up column-parallel and row-parallel. The name says which direction is in parallel, not which is in series.</p></div>
           {% include shot.html id="pack-builder" %}
         </div>
@@ -98,7 +98,7 @@ hero_lede: Install the app, build your first simulation step by step, then learn
         <div>
           <h2>Create sequences</h2>
           <p class="muted">In the app: <strong>Simulation Scenario Builder &rarr; Sequence Library</strong></p>
-          <p>A sequence is a list of steps: charge, discharge or rest, in current, C-rate, power or voltage, for a set time, or until a trigger such as a cell voltage or pack SOC fires. Build them in the table, or import a recorded load from CSV or Excel.</p>
+          <p>A sequence is a list of steps: charge, discharge or rest, in current, C-rate, power or voltage, for a set time, or until a trigger such as a cell voltage, pack SOC or cell temperature fires. Build them in the table, or import a recorded load from CSV or Excel.</p>
           <div class="callout"><p><strong>Common mistake:</strong> no rest between charge and discharge. Real cells need rest for their voltage to relax.</p></div>
           {% include shot.html id="sequence-builder" %}
         </div>
@@ -109,7 +109,7 @@ hero_lede: Install the app, build your first simulation step by step, then learn
         <div>
           <h2>Assemble the schedule</h2>
           <p class="muted">In the app: <strong>Simulation Scenario Builder</strong></p>
-          <p>Chain sequences into a <strong>day profile</strong>: one day of use, up to 24 hours, each sequence at its own ambient temperature. Then create a <strong>year profile</strong> and use its Calendar tab to assign day profiles to days, for example weekdays commute, weekends highway, with a default for every other day. Finally put one or more year profiles in order in a <strong>simulation cycle</strong>, each repeated as many times as you need: one year, or a heavy first year followed by nine lighter ones.</p>
+          <p>Chain sequences into a <strong>day profile</strong>: one day of use, up to 24 hours, each sequence at its own ambient temperature, with its own fan, pump and heater settings if the pack has them. Then create a <strong>year profile</strong> and use its Calendar tab to assign day profiles to days, for example weekdays commute, weekends highway, with a default for every other day. Finally put one or more year profiles in order in a <strong>simulation cycle</strong>, each repeated as many times as you need: one year, or a heavy first year followed by nine lighter ones.</p>
           <div class="callout"><p><strong>Common mistake:</strong> conditions on one rule combine with AND. Months = January and Days = Monday fires only on Mondays in January. The first matching rule wins, so order rules from most to least specific.</p></div>
           {% include shot.html id="simulation-cycle" %}
         </div>
@@ -183,7 +183,7 @@ hero_lede: Install the app, build your first simulation step by step, then learn
           <a href="{{ '/assets/video/examples/example-1.mp4' | relative_url }}">Download it (MP4, 10 MB)</a>.
         </video>
         <figcaption>
-          <span class="mono">01 &middot; 1:22</span>
+          <span class="mono">01 &middot; 1:19</span>
           <h3>Example 1: one cell</h3>
           <p>Read a CCCV result. Change the temperature. Let the cell heat itself.</p>
         </figcaption>
