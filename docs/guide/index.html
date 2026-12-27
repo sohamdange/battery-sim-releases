@@ -38,7 +38,7 @@ hero_lede: Install the app, build your first simulation step by step, then learn
     </figure>
     <p class="video-chapters mono">Download &middot; Install &middot; Get a key &middot; Activate</p>
     <ol class="steps reveal">
-      <li><strong>Download the installer</strong> from the <a href="{{ '/downloads/' | relative_url }}">Downloads page</a> (about 127 MB, everything bundled).</li>
+      <li><strong>Download the installer</strong> from the <a href="{{ '/downloads/' | relative_url }}">Downloads page</a> (about 110 MB, everything bundled).</li>
       <li><strong>Run it.</strong> Windows may warn that the publisher is unknown, because the installer is not code-signed yet. Check the file name, then click Run (or More info, then Run anyway). <a href="{{ '/downloads/' | relative_url }}#smartscreen">Why Windows warns, and how to check the file</a>.</li>
       <li><strong>Click through the installer:</strong> accept the licence agreement and keep the default folder. No administrator rights are needed.</li>
       <li><strong>Get a free licence key</strong> on the <a href="{{ '/licence/' | relative_url }}">licence page</a>. It is emailed to you in a few seconds. Free, no expiry, every feature included.</li>
@@ -322,7 +322,7 @@ hero_lede: Install the app, build your first simulation step by step, then learn
       </details>
       <details>
         <summary>Is every loss counted as heat?</summary>
-        <p>Not yet. Pack link resistance, cell contact resistance on the electrochemical models, and SEI film resistance lower the voltage correctly but are left out of reported heat. Each affected run&rsquo;s log carries a warning.</p>
+        <p>Not yet. Pack link resistance, and cell contact resistance on the electrochemical models, lower the voltage correctly but are left out of reported heat. Each affected run&rsquo;s log carries a warning. Heat from the SEI film is counted since add-on 12.0.</p>
       </details>
       <details>
         <summary>Can I run several simulations at once?</summary>
